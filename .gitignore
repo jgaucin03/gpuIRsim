@@ -1,0 +1,38 @@
+# Build directories
+build/
+out/
+cmake-build-*/
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+.idea/
+
+# vcpkg
+vcpkg_installed/
+
+# Compiled objects
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# Executables
+*.exe
+*.out
+
+# CUDA
+*.cubin
+*.ptx
+*.fatbin
+
+# OS
+.DS_Store
+Thumbs.db
+
+

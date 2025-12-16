@@ -1,0 +1,30 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "gpu-ir-sim",
+  "version": "1.0.0",
+  "description": "GPU-accelerated physics-based infrared image synthesis pipeline",
+  "homepage": "https://github.com/university-of-houston/gpu-ir-sim",
+  "license": "MIT",
+  "supports": "windows | linux",
+  "dependencies": [
+    "glfw3",
+    "glew",
+    "glm",
+    {
+      "name": "imgui",
+      "features": ["glfw-binding", "opengl3-binding"]
+    }
+  ],
+  "overrides": [
+  { "name": "glew", "version": "2.2.0#6" }
+  ],
+  "builtin-baseline": "b1b19307e2d2ec1eefbdb7ea069de7d4bcd31f01",
+  "features": {
+    "tests": {
+      "description": "Build unit tests",
+      "dependencies": []
+    }
+  }
+}
+
+
